@@ -14,9 +14,11 @@ print
 
 
 ### 4 ply book for standard chess
+Same generation and filtering methods as for `2moves_v1.pgn`, see the [forum post](https://groups.google.com/forum/#!msg/fishcooking/pt9MBSQMZs0/omErNOzyxesJ) for details.
 ```
 uci
 setoption name multipv value 4
+setoption name AbsMoveScore value true
 ucinewgame
 position startpos
 generate 4 perft
